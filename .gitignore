@@ -1,28 +1,15 @@
-# Secrets & env
-.env
-config.py
-credentials.json
-secrets/
-*.key
-*.pem
-*.crt
-
 # Python
 __pycache__/
 *.pyc
-
-# Editors & IDEs
+.venv/
+venv/
+env/
+.env
+.env.* 
+*.log
+data/
+logs/
+.ipynb_checkpoints/
 .vscode/
 .idea/
-
-# OS
-Thumbs.db
 .DS_Store
-node_modules/
-*.sqlite
-*.xlsx
-*.log
-node_modules/
-*.sqlite
-*.xlsx
-*.log
