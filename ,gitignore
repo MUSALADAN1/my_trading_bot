@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.env.*
+secrets.env
+
+# Node
+node_modules/
+build/
+dist/
+
+# Local OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# FAISS index (local)
+code_index.faiss
+code_metas.pkl

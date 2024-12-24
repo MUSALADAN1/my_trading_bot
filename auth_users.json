@@ -1,0 +1,11 @@
+{
+  "alice": {
+    "username": "alice",
+    "password": {
+      "salt": "f92a31f71648f2c341456df4246c90e0",
+      "hash": "3168d57e7d65012a814b9f028dbbf881743598305edbc8f3ff8b4c797d843c3e"
+    },
+    "role": "user",
+    "created_at": "2025-09-21T23:11:21.955061+00:00"
+  }
+}
