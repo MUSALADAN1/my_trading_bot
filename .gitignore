@@ -13,3 +13,39 @@ logs/
 .vscode/
 .idea/
 .DS_Store
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python env / caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets & env
+.env
+.env.* 
+.env.template
+
+# Databases / binary files / logs / spreadsheets
+*.sqlite
+*.db
+*.xlsx
+*.log
+*.egg-info/
+trade_log.xlsx
+order_store.sqlite
+orders.sqlite
+
+# Local build / indexes / data
+dist/
+build/
+data/
+logs/
+code_index*
